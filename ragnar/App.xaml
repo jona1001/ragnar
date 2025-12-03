@@ -1,0 +1,10 @@
+﻿<Application x:Class="ragnar.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ragnar"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="LoginButtonColor" Color="#FF4CAF50"/>
+        <SolidColorBrush x:Key="LogoutButtonColor" Color="#FFD32F2F"/>
+    </Application.Resources>
+</Application>
